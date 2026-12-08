@@ -6,19 +6,39 @@
 #   Sintel (c) 2010 Blender Foundation, durian.blender.org, CC BY 3.0
 #   Tears of Steel (c) 2012 Blender Foundation, mango.blender.org, CC BY 3.0
 # https://creativecommons.org/licenses/by/3.0/
-#EXTINF:-1 tvg-id="open.tos.hls" tvg-chno="1" group-title="Open movies (CC BY)",Tears of Steel (HLS)
+# Films below (from the Internet Archive): Blender Foundation / Blender Studio, studio.blender.org:
+#   Sprite Fright, Spring, Wing It!: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+#   Sintel, Big Buck Bunny, Caminandes: CC BY 3.0
+# "?path=/movie/" only tells players that sort a list by its addresses that the entry is a film; the server ignores it.
+#EXTINF:-1 tvg-id="open.tos.hls" tvg-chno="1" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-tears-of-steel.png" group-title="Open movies (CC BY)",Tears of Steel
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-id="open.tos.dash" tvg-chno="2" group-title="Open movies (CC BY)",Tears of Steel (DASH)
+#EXTINF:-1 tvg-id="open.tos.dash" tvg-chno="2" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-tears-of-steel.png" group-title="Open movies (CC BY)",Tears of Steel (DASH)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.mpd
-#EXTINF:-1 tvg-id="open.tos.mux" tvg-chno="3" group-title="Open movies (CC BY)",Tears of Steel (HLS, subtitles)
+#EXTINF:-1 tvg-id="open.tos.mux" tvg-chno="3" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-tears-of-steel.png" group-title="Open movies (CC BY)",Tears of Steel (subtitles)
 https://test-streams.mux.dev/tos_ismc/main.m3u8
-#EXTINF:-1 tvg-id="open.tos.mov" tvg-chno="4" group-title="Open movies (CC BY)",Tears of Steel 720p (Blender)
+#EXTINF:-1 tvg-id="open.tos.mov" tvg-chno="4" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-tears-of-steel.png" group-title="Open movies (CC BY)",Tears of Steel (720p)
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
-#EXTINF:-1 tvg-id="open.sintel.trailer" tvg-chno="5" group-title="Open movies (CC BY)",Sintel trailer 720p (Blender)
+#EXTINF:-1 tvg-id="open.sintel.trailer" tvg-chno="5" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-sintel.png" group-title="Open movies (CC BY)",Sintel (trailer)
 https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
-#EXTINF:-1 tvg-id="open.bbb.hls" tvg-chno="6" group-title="Animation (CC BY)",Big Buck Bunny (HLS)
+#EXTINF:-1 tvg-id="open.bbb.hls" tvg-chno="6" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-big-buck-bunny.png" group-title="Animation (CC BY)",Big Buck Bunny
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 tvg-id="open.bbb.dash" tvg-chno="7" group-title="Animation (CC BY)",Big Buck Bunny (DASH)
+#EXTINF:-1 tvg-id="open.bbb.dash" tvg-chno="7" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-big-buck-bunny.png" group-title="Animation (CC BY)",Big Buck Bunny (DASH)
 https://dash.akamaized.net/akamai/bbb_30fps/bbb_30fps.mpd
-#EXTINF:-1 tvg-id="open.bbb.mp4" tvg-chno="8" group-title="Animation (CC BY)",Big Buck Bunny 320x180 (MP4)
+#EXTINF:-1 tvg-id="open.bbb.mp4" tvg-chno="8" tvg-logo="https://wit3k3.github.io/lumentv/img/logo-big-buck-bunny.png" group-title="Animation (CC BY)",Big Buck Bunny (SD)
 https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-caminandes-llama-drama.jpg" group-title="Films (CC BY)",Caminandes: Llama Drama (2013)
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4?path=/movie/
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-caminandes-gran-dillama.jpg" group-title="Films (CC BY)",Caminandes: Gran Dillama (2013)
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4?path=/movie/
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-caminandes-llamigos.jpg" group-title="Films (CC BY)",Caminandes: Llamigos (2016)
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4?path=/movie/
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-big-buck-bunny.jpg" group-title="Films (CC BY)",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4?path=/movie/
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-wing-it.jpg" group-title="Films (CC BY)",Wing It! (2023)
+https://archive.org/download/wing_it/wing_it.mp4?path=/movie/
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-sintel.jpg" group-title="Films (CC BY)",Sintel (2010)
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4?path=/movie/
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-spring.jpg" group-title="Films (CC BY)",Spring (2019)
+https://archive.org/download/springopenmovie/springopenmovie.mp4?path=/movie/
+#EXTINF:-1 tvg-logo="https://wit3k3.github.io/lumentv/img/poster-sprite-fright.jpg" group-title="Films (CC BY)",Sprite Fright (2021)
+https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4?path=/movie/
